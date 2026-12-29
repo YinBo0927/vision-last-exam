@@ -1,0 +1,37 @@
+SLAP-2M, LUC3D project, recordings from the Falkner lab at Princeton
+https://huggingface.co/datasets/talmolab/slap-2m
+https://talmolab.github.io/luc3d-page/
+Dataset revision 683b01330e775cb9a7e4bf5080f2284e9e189509
+Task session 2022-10-07/10072022145420
+Training sessions 2022-10-07/10072022150448 and 2022-10-07/10072022151549
+
+Credit for LUC3D, Multi-animal 3D pose tracking in the browser, as listed on
+the project page, goes to Eric J. Leonardis, Stefan N. Oline, Isaac Tang,
+Joshua Park, Bartul Mimica, Liezl Maree, Shayan Afshar, Olivia Timmermans,
+Jinrun Jiang, Liza Whitmire, Aaron Zhu, Talisa Wines, Kay M. Tye, Mala Murthy,
+Annegret L. Falkner and Talmo D. Pereira.
+
+The dataset card declares MIT. The files here contain cropped, scaled and
+temporally subsampled silent views, derived calibration, a separately trained detector,
+and discrete results derived from the released 3D poses. The task, transformation
+and evaluation are independent of the source authors.
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

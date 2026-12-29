@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/bio-social-formation-001"
+version = "0.1.0"
+description = "Recover group posture correspondences in synchronized four-camera animal recordings"
+keywords = ["vle", "real-video", "bio", "mouse", "multi-view"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "Hugging Face"
+source_id = "talmolab/slap-2m / 2022-10-07/10072022145420"
+source_license = "MIT"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "640x640"
+video_fps = 15.0
+video_duration_sec = 608.533333
+reward_rule = "Exact match of every integer in the ordered table in the requested JSON schema."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

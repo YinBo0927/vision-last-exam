@@ -1,0 +1,52 @@
+{
+  "model": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "started": "2026-12-27T16:59:25.528072+00:00",
+  "rc": 0,
+  "end": "2026-12-27T17:46:54.616719+00:00",
+  "input_intact": true,
+  "answer_sha256": "ba027b3d2a1867da61be4fb45ad9bc0683c9d5efb88a76fd7520010c01e43d76",
+  "web_search": 0,
+  "solver_network": false,
+  "source": "Codex CLI",
+  "working_inputs": [
+    "input.mp4"
+  ],
+  "prompt_sha256": "82d700f2d186ab2dfad4c5a1a4168f2f81a7071c74906bcca37f0d3d5490ceaa",
+  "input_sha256": "8d537cdf3b78d88e9eae0332e21ce134387142b708376618a2a4d66fcbbfc51f",
+  "instruction_sha256": "3b2e10ab10456a7c39fdc358b4166e5f71a0d9c58be844f0e0b0e51ebdffe740",
+  "gt_sha256": "1520d75e741079903069ad1478a0e8df82872aae12cfb933055d16078c4b0885",
+  "grader_sha256": "336cc3dcf0e1dceaffa5a15465f6940d7f3d11ec70f8c6b6f1a711b82338ec5a",
+  "reward": 0,
+  "rows": 56,
+  "correct": 52,
+  "wrong_rows_one_based": [
+    22,
+    23,
+    25,
+    27
+  ],
+  "mismatch_count_by_column": [
+    2,
+    2,
+    2,
+    2,
+    3
+  ],
+  "runtime_seconds": 2849.08,
+  "client_header": [
+    "OpenAI Codex v0.180.0-alpha.5.1",
+    "model: gpt-6.3-astra",
+    "provider: openai",
+    "approval: never",
+    "sandbox: workspace-write [workdir]",
+    "reasoning effort: xhigh"
+  ],
+  "timeout_seconds": 7200,
+  "prompt_prefix": "You are solving an isolated offline benchmark. Treat the current directory as /workspace and every /workspace/ path below as relative to it. You have only the supplied input, your own code and local tools including python3 with NumPy, SciPy, OpenCV, and ffmpeg. No web, memory, prior tasks or external solutions. Solve autonomously, save answer.json and finish.\n\n",
+  "no_subagents": true,
+  "memories": false,
+  "plugins": false,
+  "disallowed_external_read_check": "PermissionError",
+  "localhost_connect_check": "EPERM"
+}
